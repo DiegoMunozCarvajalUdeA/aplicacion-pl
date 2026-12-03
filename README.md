@@ -222,7 +222,7 @@ Ver `docs/plan.md` para el estado por paquete y la rúbrica.
 - Repositorio remoto: <https://github.com/DiegoMunozCarvajalUdeA/aplicacion-pl> (privado).
 - Despliegue: **[URL por completar]**.
 - Manual: [`docs/manual/manual.pdf`](docs/manual/manual.pdf), 5 páginas.
-- Video: máximo 5 minutos; **[URL por completar]**. Guion en `docs/video.md`.
+- Video: máximo 5 minutos; [https://youtu.be/eLCWUkKFDNQ].
 - Sustentación: 15 minutos; todos deben explicar y modificar cualquier módulo.
 - Registrar commits propios de cada integrante; los commits de preparación no
   reemplazan las contribuciones del equipo.
